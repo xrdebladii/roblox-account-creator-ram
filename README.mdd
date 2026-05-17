@@ -1,0 +1,15 @@
+# Roblox Account Creator + RAM Importer
+
+Discord bot that automates Roblox account creation using Playwright and imports .ROBLOSECURITY cookies into RAM.
+
+## Features
+- `!createaccounts <amount>`
+- Proxy support
+- RAM integration
+- Temp mail placeholder
+
+## Setup
+1. `pip install -r requirements.txt`
+2. Install Playwright browsers: `playwright install chromium`
+3. Fill in your tokens in `.env`
+4. Run: `python bot.py`
